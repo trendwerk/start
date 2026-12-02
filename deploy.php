@@ -107,4 +107,6 @@ task('purge:varnish', function () {
 after('deploy:prepare', 'deploy:build');
 after('deploy', 'purge:opcache');
 after('deploy', 'purge:varnish');
+after('rollback', 'purge:opcache');
+after('rollback', 'purge:varnish');
 after('deploy:failed', 'deploy:unlock');
