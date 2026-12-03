@@ -18,7 +18,6 @@ This starter project uses the folowing PHP dependencies and JavaScript packages 
 - [Vite](https://vite.dev/) - Frontend build tool and local development server
 - [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework
 - [Prettier](https://prettier.io/) - Code formatting
-- [Prettier PHP](https://github.com/prettier/plugin-php) - PHP code formatting
 - [Deployer](https://deployer.org/) - PHP deployment tool
 - [GitHub actions](https://github.com/features/actions) - Automatic deployment
 
