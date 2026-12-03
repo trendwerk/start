@@ -32,7 +32,7 @@ host('production')
 
 // Install NPM dependencies, build and upload compiled styles and scripts
 task('deploy:build', function () {
-  runLocally('npm install');
+  runLocally('npm ci');
   runLocally('npm run build');
   upload(
     'web/wp-content/themes/theme/dist/',
