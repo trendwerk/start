@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-18T11:07:16+00:00\n"
+"POT-Creation-Date: 2026-12-18T11:10:18+00:00\n"
 "Project-Id-Version: Theme 1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/theme\n"
 "X-Domain: theme\n"
@@ -78,11 +78,11 @@ msgstr ""
 msgid "Custom"
 msgstr ""
 
-#: classes/GeneralContent.php:17
+#: classes/GeneralContent.php:31
 msgid "General content"
 msgstr ""
 
-#: classes/GeneralContent.php:36
+#: classes/GeneralContent.php:41
 msgid "General"
 msgstr ""
 
@@ -96,42 +96,34 @@ msgstr ""
 msgid "Footer menu"
 msgstr ""
 
-#: classes/PostTypes/Page.php:19
-msgid "Pages"
-msgstr ""
-
-#: classes/PostTypes/Page.php:20
+#: classes/PostTypes/Page.php:31
 msgid "Page"
 msgstr ""
 
-#: classes/PostTypes/Page.php:37
-#: classes/PostTypes/Post.php:39
+#: classes/PostTypes/Page.php:31
+#: classes/PostTypes/Post.php:33
 #: classes/User.php:46
 msgid "settings"
 msgstr ""
 
-#: classes/PostTypes/Post.php:21
-msgid "Posts"
-msgstr ""
-
-#: classes/PostTypes/Post.php:22
+#: classes/PostTypes/Post.php:33
 msgid "Post"
 msgstr ""
 
-#: classes/PostTypes/Post.php:44
+#: classes/PostTypes/Post.php:38
 #: classes/Traits/HasFields.php:25
 msgid "Image"
 msgstr ""
 
-#: classes/PostTypes/Post.php:76
+#: classes/PostTypes/Post.php:70
 msgid "By"
 msgstr ""
 
-#: classes/PostTypes/Post.php:95
+#: classes/PostTypes/Post.php:89
 msgid "category"
 msgstr ""
 
-#: classes/PostTypes/Post.php:96
+#: classes/PostTypes/Post.php:90
 msgid "categories"
 msgstr ""
 

@@ -11,15 +11,9 @@ class Page
   use HasFields;
 
   public static string $postType = 'page';
-  public static array $labels;
 
   public static function init(): void
   {
-    static::$labels = [
-      'name' => __('Pages', 'theme'),
-      'singular_name' => __('Page', 'theme'),
-    ];
-
     // Register page fields
     add_action('acf/init', [static::class, 'registerFields']);
   }
@@ -33,8 +27,7 @@ class Page
 
     acf_add_local_field_group([
       'key' => "{$key}_settings",
-      'title' =>
-        static::$labels['singular_name'] . ' ' . __('settings', 'theme'),
+      'title' => __('Page', 'theme') . ' ' . __('settings', 'theme'),
       'fields' => array_merge(
         static::headerFields($key),
         static::ctaFields($key)

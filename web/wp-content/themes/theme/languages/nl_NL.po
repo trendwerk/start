@@ -6,7 +6,7 @@ msgstr ""
 "Language-Team: \n"
 "Last-Translator: \n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-18T11:07:17+00:00\n"
+"PO-Revision-Date: 2026-12-18T11:10:19+00:00\n"
 "POT-Creation-Date: 2025-06-03 14:32+0200\n"
 "Project-Id-Version: Custom theme\n"
 "Report-Msgid-Bugs-To: \n"
@@ -83,11 +83,11 @@ msgstr "Selecteer een categorie om alleen artikelen uit deze categorie weer te g
 msgid "Custom"
 msgstr "Custom"
 
-#: classes/GeneralContent.php:17
+#: classes/GeneralContent.php:31
 msgid "General content"
 msgstr "Algemene inhoud"
 
-#: classes/GeneralContent.php:36
+#: classes/GeneralContent.php:41
 msgid "General"
 msgstr "Algemeen"
 
@@ -101,42 +101,34 @@ msgstr "Hoofdmenu"
 msgid "Footer menu"
 msgstr "Footer menu"
 
-#: classes/PostTypes/Page.php:19
-msgid "Pages"
-msgstr "Pagina’s"
-
-#: classes/PostTypes/Page.php:20
+#: classes/PostTypes/Page.php:31
 msgid "Page"
 msgstr "Pagina"
 
-#: classes/PostTypes/Page.php:37
-#: classes/PostTypes/Post.php:39
+#: classes/PostTypes/Page.php:31
+#: classes/PostTypes/Post.php:33
 #: classes/User.php:46
 msgid "settings"
 msgstr "instellingen"
 
-#: classes/PostTypes/Post.php:21
-msgid "Posts"
-msgstr "Berichten"
-
-#: classes/PostTypes/Post.php:22
+#: classes/PostTypes/Post.php:33
 msgid "Post"
 msgstr "Bericht"
 
-#: classes/PostTypes/Post.php:44
+#: classes/PostTypes/Post.php:38
 #: classes/Traits/HasFields.php:25
 msgid "Image"
 msgstr "Afbeelding"
 
-#: classes/PostTypes/Post.php:76
+#: classes/PostTypes/Post.php:70
 msgid "By"
 msgstr "Door"
 
-#: classes/PostTypes/Post.php:95
+#: classes/PostTypes/Post.php:89
 msgid "category"
 msgstr "categorie"
 
-#: classes/PostTypes/Post.php:96
+#: classes/PostTypes/Post.php:90
 msgid "categories"
 msgstr "categorieën"
 
