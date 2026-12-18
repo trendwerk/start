@@ -2,9 +2,11 @@
 
 namespace Theme;
 
+use Exception;
 use InvalidArgumentException;
-use League\Glide\Filesystem\FileNotFoundException;
 use League\Glide\ServerFactory;
+use League\Glide\Signatures\SignatureFactory;
+use League\Glide\Signatures\SignatureInterface;
 
 class Image
 {
@@ -30,40 +32,42 @@ class Image
   }
 
   /**
-   * Handle image resizing with Glide.
+   * Handle image resizing with Glide. Only accepts URLs signed by this class, so visitors can't fill the disk with other sizes.
    */
   public static function handleResize()
   {
-    $uri = strtok($_SERVER['REQUEST_URI'], '?');
+    $uri = strtok($_SERVER['REQUEST_URI'] ?? '', '?');
+    $params = wp_unslash($_GET);
 
-    // Get and escape URL parameters
-    $params = array_map(function ($param) {
-      return esc_attr($param);
-    }, $_GET);
-
-    // Bail if this is not an image request or if 'url' or 'w' parameter is not present
-    if (
-      !str_starts_with($uri, '/img') ||
-      !isset($params['url']) ||
-      !isset($params['w'])
-    ) {
+    // Bail if this is not an image request
+    if ($uri !== '/img' || !isset($params['url'])) {
       return;
     }
 
-    // Return the resized image or 404 error page if image is not found
+    // Return the resized image, or the 404 page if the signature is invalid or the file is missing or not an image
     try {
+      static::signature()->validateRequest($uri, $params);
+
       $server = ServerFactory::create([
         'source' => 'wp-content/uploads',
         'cache' => 'wp-content/uploads/glide-cache',
         'max_image_size' => 2400 * 2400,
       ]);
       $server->outputImage($params['url'], $params);
-    } catch (FileNotFoundException $exception) {
+    } catch (Exception $exception) {
       status_header(404);
       include get_query_template('404');
     }
 
     die();
+  }
+
+  /**
+   * Get the signature that protects the resize URLs.
+   */
+  private static function signature(): SignatureInterface
+  {
+    return SignatureFactory::create(wp_salt());
   }
 
   public function __construct(array $args)
@@ -155,22 +159,25 @@ class Image
   }
 
   /**
-   * Add resize parameters for Glide to the image src.
+   * Get the signed Glide URL of the resized image. Images outside our uploads, such as production images on a local site, keep their own URL.
    */
   private function resize(array $params): string
   {
-    // Replace image URL so it is handled by Glide
-    $src = str_replace('/wp-content/uploads', '/img?url=', $this->url);
+    $url = set_url_scheme($this->url);
+    $uploadsUrl = set_url_scheme(wp_upload_dir()['baseurl']);
 
-    // Add fit, format and quality
-    $params = array_merge($params, [
+    if (!str_starts_with($url, $uploadsUrl)) {
+      return $this->url;
+    }
+
+    $params = static::signature()->addSignature('/img', [
+      'url' => substr($url, strlen($uploadsUrl)),
+      ...$params,
       'fit' => $this->fit,
       'fm' => 'webp',
       'q' => 75,
     ]);
 
-    // Return image URL with Glide parameters
-    $query = http_build_query($params);
-    return "$src&$query";
+    return home_url('/img?' . http_build_query($params));
   }
 }
