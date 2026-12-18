@@ -1,0 +1,6 @@
+input,
+select,
+textarea {
+  @apply rounded border border-gray-400 px-4 py-2;
+  @apply focus:border-primary-600 focus:outline-none;
+}

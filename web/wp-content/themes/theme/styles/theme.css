@@ -7,6 +7,7 @@ We can't use import.meta.glob in theme.js because Tailwind utilities have to be 
 @import './base/body.css';
 @import './base/cite.css';
 @import './base/figcaption.css';
+@import './base/form.css';
 @import './base/heading.css';
 @import './base/hr.css';
 @import './base/iframe.css';
