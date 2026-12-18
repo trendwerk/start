@@ -32,7 +32,7 @@ msgstr "https://github.com/sboerrigter/start"
 #. Description of the theme
 #: style.css:4
 msgid "Custom WordPress theme, built with <a href=\"https://github.com/sboerrigter/start\">Start</a>."
-msgstr "Maatwerk WordPress theme, gemaakt met <a href=“https://github.com/sboerrigter/start”>Start</a>."
+msgstr "Maatwerk WordPress theme, gemaakt met <a href=\"https://github.com/sboerrigter/start\">Start</a>."
 
 #. Author of the theme
 #: style.css:5
