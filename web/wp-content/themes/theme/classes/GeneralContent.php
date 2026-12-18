@@ -64,15 +64,14 @@ class GeneralContent
   }
 
   /**
-   * Purge Varnish cache when general content is saved.
+   * Purge Varnish cache when general content is saved and the Varnish plugin is active.
+   *
+   * @param int|string $postId
    */
-  public static function purgeOnSave()
+  public static function purgeOnSave($postId)
   {
-    $screen = get_current_screen();
-
-    if ($screen->id == 'toplevel_page_' . static::$name) {
-      $all = home_url() . '/?vhp-regex';
-      VarnishPurger::purge_url($all);
+    if ($postId === 'options' && class_exists(VarnishPurger::class)) {
+      VarnishPurger::purge_url(home_url('/?vhp-regex'));
     }
   }
 }
