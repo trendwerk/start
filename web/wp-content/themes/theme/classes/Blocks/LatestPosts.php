@@ -32,7 +32,7 @@ class LatestPosts
       'title' => static::$title,
       'description' => __(
         'Three latest articles, can be filtered by category',
-        'theme'
+        'theme',
       ),
       'category' => 'custom',
       'icon' => Editor::icon('pin'),
@@ -89,7 +89,7 @@ class LatestPosts
           'label' => __('Category', 'theme'),
           'instructions' => __(
             'Select a category to only show articles from this category.',
-            'theme'
+            'theme',
           ),
           'type' => 'taxonomy',
           'field_type' => 'select',

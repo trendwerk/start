@@ -37,7 +37,7 @@ class Page
         static::$labels['singular_name'] . ' ' . __('settings', 'theme'),
       'fields' => array_merge(
         static::headerFields($key),
-        static::ctaFields($key)
+        static::ctaFields($key),
       ),
       'instruction_placement' => 'field',
       'location' => [

@@ -9,7 +9,7 @@ class WpMailSmtp
     // Disable weekly email summaries
     add_filter(
       'wp_mail_smtp_reports_emails_summary_is_disabled',
-      '__return_true'
+      '__return_true',
     );
   }
 }

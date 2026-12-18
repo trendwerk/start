@@ -21,7 +21,11 @@ class Mail
   {
     if (WP_ENV !== 'production' && defined('DEV_MAIL_TO') && DEV_MAIL_TO) {
       $args['to'] = DEV_MAIL_TO;
-      $args['headers'] = preg_replace('/^\s*b?cc\s*:.*/im', '', $args['headers']);
+      $args['headers'] = preg_replace(
+        '/^\s*b?cc\s*:.*/im',
+        '',
+        $args['headers'],
+      );
     }
 
     return $args;

@@ -130,7 +130,7 @@ class Image
       $widths,
       array_map(function ($number) {
         return $number * 2;
-      }, $widths)
+      }, $widths),
     );
 
     // Remove duplicate widths and sort

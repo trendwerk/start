@@ -67,7 +67,7 @@ class Post
   public function meta(
     bool $showAuthor = true,
     bool $showDate = true,
-    bool $showCategories = true
+    bool $showCategories = true,
   ): ?string {
     $meta = [];
 
@@ -146,7 +146,7 @@ class Post
               'terms' => $termIds,
             ],
           ],
-        ])
+        ]),
       );
 
       $posts = array_merge($posts, $relatedPosts);
@@ -168,7 +168,7 @@ class Post
               'terms' => $termIds,
             ],
           ],
-        ])
+        ]),
       );
 
       $posts = array_merge($posts, $relatedPosts);
@@ -179,7 +179,7 @@ class Post
       $latestPosts = get_posts(
         array_merge($query, [
           'post__not_in' => array_merge([$this->id], $posts),
-        ])
+        ]),
       );
 
       $posts = array_merge($posts, $latestPosts);

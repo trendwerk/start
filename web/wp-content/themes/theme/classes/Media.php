@@ -133,7 +133,7 @@ class Media
         $uploadDir['baseurl'],
         rtrim(PRODUCTION_URL, '/') .
           wp_parse_url($uploadDir['baseurl'], PHP_URL_PATH),
-        $url
+        $url,
       );
     }
 
@@ -190,7 +190,7 @@ class Media
       function ($match) {
         return static::productionImages($match[0]);
       },
-      $content
+      $content,
     );
   }
 
@@ -251,7 +251,7 @@ class Media
         set_url_scheme($productionBase, 'http'),
       ],
       $uploadDir['baseurl'],
-      $content
+      $content,
     );
   }
 
@@ -313,7 +313,7 @@ class Media
     if (
       preg_match(
         '/^[\da-f]{8}-[\da-f]{4}-[\da-f]{4}-[\da-f]{4}-[\da-f]{12}$/iD',
-        $slug
+        $slug,
       ) > 0
     ) {
       return $slug;

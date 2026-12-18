@@ -41,7 +41,7 @@ class Editor
       'allowed_block_types_all',
       [static::class, 'setAllowedBlockTypes'],
       10,
-      2
+      2,
     );
 
     // Add a custom block category
@@ -86,7 +86,7 @@ class Editor
   public static function icon(string $name): string
   {
     return file_get_contents(
-      ABSPATH . WPINC . "/images/icon-library/{$name}.svg"
+      ABSPATH . WPINC . "/images/icon-library/{$name}.svg",
     );
   }
 }
