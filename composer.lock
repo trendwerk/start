@@ -4,7 +4,7 @@
     "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
     "This file is @generated automatically"
   ],
-  "content-hash": "f373144a08246da24af512f049a398f6",
+  "content-hash": "2943542af8631de338a0a326107adb95",
   "packages": [
     {
       "name": "brick/math",
@@ -1752,15 +1752,15 @@
     },
     {
       "name": "wpackagist-plugin/seo-by-rank-math",
-      "version": "1.0.283",
+      "version": "1.0.285",
       "source": {
         "type": "svn",
         "url": "https://plugins.svn.wordpress.org/seo-by-rank-math/",
-        "reference": "tags/1.0.283"
+        "reference": "tags/1.0.285"
       },
       "dist": {
         "type": "zip",
-        "url": "https://downloads.wordpress.org/plugin/seo-by-rank-math.1.0.283.zip"
+        "url": "https://downloads.wordpress.org/plugin/seo-by-rank-math.1.0.285.zip"
       },
       "require": {
         "composer/installers": "^1.0 || ^2.0"
@@ -1806,15 +1806,15 @@
     },
     {
       "name": "wpackagist-plugin/wp-mail-smtp",
-      "version": "4.10.5",
+      "version": "4.11.0",
       "source": {
         "type": "svn",
         "url": "https://plugins.svn.wordpress.org/wp-mail-smtp/",
-        "reference": "tags/4.10.5"
+        "reference": "tags/4.11.0"
       },
       "dist": {
         "type": "zip",
-        "url": "https://downloads.wordpress.org/plugin/wp-mail-smtp.4.10.5.zip"
+        "url": "https://downloads.wordpress.org/plugin/wp-mail-smtp.4.11.0.zip"
       },
       "require": {
         "composer/installers": "^1.0 || ^2.0"
@@ -1824,10 +1824,10 @@
     },
     {
       "name": "wpengine/advanced-custom-fields-pro",
-      "version": "6.8.12",
+      "version": "6.8.13.1",
       "dist": {
         "type": "zip",
-        "url": "https://connect.advancedcustomfields.com/v2/plugins/composer_download?s=composer&p=pro&t=6.8.12"
+        "url": "https://connect.advancedcustomfields.com/v2/plugins/composer_download?s=composer&p=pro&t=6.8.13.1"
       },
       "require": {
         "composer/installers": "~1.0 || ~2.0"
@@ -2676,7 +2676,7 @@
   "prefer-stable": true,
   "prefer-lowest": false,
   "platform": {
-    "php": ">=8.3"
+    "php": ">=8.4"
   },
   "platform-dev": {},
   "platform-overrides": {
