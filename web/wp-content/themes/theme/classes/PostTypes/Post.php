@@ -72,10 +72,10 @@ class Post
     $meta = [];
 
     // Author
-    if ($showAuthor) {
+    $author = $this->author();
+
+    if ($showAuthor && ($name = $author->name())) {
       $label = __('By', 'theme');
-      $author = $this->author();
-      $name = $author->name();
       $link = $author->link();
       $class =
         'text-gray-800 no-underline hover:text-primary-600 hover:underline';

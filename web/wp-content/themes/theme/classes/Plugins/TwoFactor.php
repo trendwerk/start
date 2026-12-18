@@ -21,6 +21,7 @@ class TwoFactor
     if (
       !class_exists('Two_Factor_Core') ||
       wp_doing_ajax() ||
+      (defined('WP_CLI') && WP_CLI) ||
       !current_user_can('edit_posts') ||
       Two_Factor_Core::is_user_using_two_factor(get_current_user_id())
     ) {

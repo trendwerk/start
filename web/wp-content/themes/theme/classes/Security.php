@@ -22,6 +22,11 @@ class Security
 
     // Hide WordPress version
     add_filter('the_generator', '__return_empty_string');
+
+    // Discourage search engines from indexing non-production environments
+    if (defined('DISALLOW_INDEXING') && DISALLOW_INDEXING) {
+      add_filter('pre_option_blog_public', '__return_zero');
+    }
   }
 
   /**

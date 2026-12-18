@@ -5,7 +5,7 @@ $image = new Image($args);
 ?>
 
 <img
-  alt="<?= $image->alt; ?>"
+  alt="<?= esc_attr($image->alt); ?>"
   class="<?= $image->class; ?> object-cover bg-gray-600"
   data-name="image"
   fetchpriority="<?= $image->loading == 'eager' ? 'high' : 'low'; ?>"
