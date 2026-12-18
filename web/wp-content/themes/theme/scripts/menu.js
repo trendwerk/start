@@ -5,12 +5,24 @@ const items = document.querySelectorAll('.menu-item');
 
 // Toggle menu
 if (toggle) {
+  const setOpen = (open) => {
+    body.classList.toggle('max-lg:overflow-hidden', open);
+    menu.classList.toggle('menu-open', open);
+    toggle.classList.toggle('menu-toggle-open', open);
+    toggle.setAttribute('aria-expanded', open);
+  };
+
   toggle.addEventListener('click', () => {
     window.scrollTo(0, 0);
+    setOpen(!menu.classList.contains('menu-open'));
+  });
 
-    body.classList.toggle('max-lg:overflow-hidden');
-    menu.classList.toggle('menu-open');
-    toggle.classList.toggle('menu-toggle-open');
+  // Close the menu on Escape and return the focus to the toggle
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && menu.classList.contains('menu-open')) {
+      setOpen(false);
+      toggle.focus();
+    }
   });
 }
 
@@ -20,7 +32,8 @@ items.forEach((item) => {
 
   if (toggle) {
     toggle.addEventListener('click', () => {
-      item.classList.toggle('menu-item-open');
+      const open = item.classList.toggle('menu-item-open');
+      toggle.setAttribute('aria-expanded', open);
     });
   }
 });

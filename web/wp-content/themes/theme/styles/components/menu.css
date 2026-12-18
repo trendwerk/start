@@ -1,5 +1,5 @@
 .menu-open {
-  @apply !pointer-events-auto !flex !translate-y-0 !opacity-100;
+  @apply !visible !flex !translate-y-0 !opacity-100;
 }
 
 .menu-toggle-open {
@@ -25,11 +25,11 @@
 }
 
 .menu-item-open {
-  .menu-item-toggle {
+  > div > .menu-item-toggle {
     @apply !rotate-0;
   }
 
-  .menu-item-children {
+  > .menu-item-children {
     @apply flex lg:hidden;
   }
 }
