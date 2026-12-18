@@ -1,6 +1,6 @@
 <?php
-$url = urlencode($p->link());
-$title = urlencode($p->title());
+$url = rawurlencode($p->link());
+$title = rawurlencode(html_entity_decode(strip_tags($p->title())));
 
 $buttons = [
   [
