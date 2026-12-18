@@ -28,6 +28,9 @@ if (toggle) {
 
 // Toggle submenu items
 items.forEach((item) => {
+  // Don't focus items on a mouse click, because focus keeps the submenu open
+  item.addEventListener('mousedown', (event) => event.preventDefault());
+
   const toggle = item.querySelector('.menu-item-toggle');
 
   if (toggle) {
