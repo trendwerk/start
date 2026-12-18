@@ -36,7 +36,7 @@ trait HasFields
    */
   protected static function ctaFields(
     string $key,
-    bool $isOptionsPage = false
+    bool $isOptionsPage = false,
   ): array {
     return array_merge(
       [
@@ -54,7 +54,7 @@ trait HasFields
             'label' => __('Show component', 'theme'),
             'message' => __(
               'Show "Call to action" component on this page',
-              'theme'
+              'theme',
             ),
             'type' => 'true_false',
             'default_value' => true,
@@ -114,7 +114,7 @@ trait HasFields
             ],
           ],
         ],
-      ])
+      ]),
     );
   }
 
@@ -124,7 +124,7 @@ trait HasFields
   protected static function buttonsFields(
     string $key,
     string $prefix,
-    array $args = []
+    array $args = [],
   ): array {
     return [
       array_merge(
@@ -159,7 +159,7 @@ trait HasFields
             ],
           ],
         ],
-        $args
+        $args,
       ),
     ];
   }
@@ -174,7 +174,7 @@ trait HasFields
 
     return sprintf(
       __('Overwrites the default value in %s settings.', 'theme'),
-      "<a href='{$adminUrl}' target='_blank'>{$title}</a>"
+      "<a href='{$adminUrl}' target='_blank'>{$title}</a>",
     );
   }
 }

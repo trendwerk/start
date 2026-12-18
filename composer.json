@@ -26,7 +26,7 @@
     }
   },
   "require": {
-    "php": ">=8.3",
+    "php": ">=8.4",
     "composer/installers": "*",
     "koodimonni-language/core-nl_nl": "~7.2.0",
     "league/glide": "^3.0",

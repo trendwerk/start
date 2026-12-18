@@ -14,7 +14,7 @@ class Oembed
       'acf/format_value/type=oembed',
       [static::class, 'lazyLoadYoutube'],
       11,
-      3
+      3,
     );
   }
 
@@ -30,7 +30,7 @@ class Oembed
     preg_match(
       '%(?:youtube(?:-nocookie)?\.com/(?:[^/]+/.+/|(?:v|e(?:mbed)?)/|.*[?&]v=)|youtu\.be/)([^"&?/ ]{11})%i',
       $html,
-      $matches
+      $matches,
     );
     $youtubeId = $matches[1] ?? null;
 

@@ -1,9 +1,8 @@
 User-agent: *
 
 Disallow: /wp/wp-admin/
-Disallow: /wp/wp-includes/
 Disallow: /wp/wp-login.php
 Disallow: /wp/readme.html
 Disallow: /trackback/
 
-Sitemap: /sitemap_index.xml
+Sitemap: https://start.trendwerk.dev/sitemap_index.xml

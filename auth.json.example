@@ -2,7 +2,7 @@
   "http-basic": {
     "connect.advancedcustomfields.com": {
       "username": "LICENSE_KEY",
-      "password": "http://www.start.test"
+      "password": "https://www.start.test"
     }
   }
 }

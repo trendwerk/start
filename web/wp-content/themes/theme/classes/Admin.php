@@ -133,7 +133,7 @@ final class Admin
         'public' => true,
         '_builtin' => false,
       ],
-      'objects'
+      'objects',
     );
 
     foreach ($postTypes as $postType) {

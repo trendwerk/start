@@ -13,7 +13,7 @@ set('use_atomic_symlink', false);
 
 // Defaults
 set('branch', 'main');
-set('local_url', 'http://www.start.test');
+set('local_url', 'https://www.start.test');
 set('deploy_path', '/var/www/vhosts/TB01-004/{{remote_user}}/site');
 set('port', 2223);
 
@@ -36,7 +36,7 @@ task('deploy:build', function () {
   runLocally('npm run build');
   upload(
     'web/wp-content/themes/theme/dist/',
-    '{{release_path}}/web/wp-content/themes/theme/dist/'
+    '{{release_path}}/web/wp-content/themes/theme/dist/',
   );
 });
 
@@ -61,7 +61,7 @@ task('db:pull', function () {
 task('db:push', function () {
   $sure = askConfirmation(
     'Are you sure you want to overwite the remote database?',
-    false
+    false,
   );
   if (!$sure) {
     die('Task aborted.');
@@ -72,7 +72,7 @@ task('db:push', function () {
   runLocally('rm -f db.sql');
   run('cd {{deploy_path}}/current && wp db import {{deploy_path}}/db.sql');
   run(
-    'cd {{deploy_path}}/current && wp search-replace {{local_url}} {{remote_url}} --all-tables'
+    'cd {{deploy_path}}/current && wp search-replace {{local_url}} {{remote_url}} --all-tables',
   );
   run('rm -f {{deploy_path}}/db.sql');
 });
@@ -80,14 +80,14 @@ task('db:push', function () {
 // Pull uploads: dep uploads:pull
 task('uploads:pull', function () {
   runLocally(
-    'rsync -avz -e "ssh -p {{port}}" {{remote_user}}@{{hostname}}:{{deploy_path}}/shared/web/wp-content/uploads ./web/wp-content'
+    'rsync -avz -e "ssh -p {{port}}" {{remote_user}}@{{hostname}}:{{deploy_path}}/shared/web/wp-content/uploads ./web/wp-content',
   );
 });
 
 // Push uploads: dep uploads:push
 task('uploads:push', function () {
   runLocally(
-    'rsync -avz -e "ssh -p {{port}}" ./web/wp-content/uploads {{remote_user}}@{{hostname}}:{{deploy_path}}/shared/web/wp-content'
+    'rsync -avz -e "ssh -p {{port}}" ./web/wp-content/uploads {{remote_user}}@{{hostname}}:{{deploy_path}}/shared/web/wp-content',
   );
 });
 
@@ -99,7 +99,7 @@ task('purge:opcache', function () {
 // Purge Varnish
 task('purge:varnish', function () {
   run(
-    'curl -sX BAN -H "X-Ban-Method: exact" -H "X-Ban-Host: {{remote_domain}}" http://localhost/ > /dev/null'
+    'curl -sX BAN -H "X-Ban-Method: exact" -H "X-Ban-Host: {{remote_domain}}" http://localhost/ > /dev/null',
   );
 });
 
