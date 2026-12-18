@@ -64,7 +64,7 @@ class GeneralContent
   }
 
   /**
-   * Purge Varnish cache when general content is saved and the Varnish plugin is active.
+   * Purge Varnish cache when general content is saved.
    *
    * @param int|string $postId
    */

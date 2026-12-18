@@ -14,8 +14,7 @@ class TwoFactor
 
   /**
    * Redirect users who can edit posts to their profile until they have set up
-   * two-factor. Skipped in WP-CLI, because the redirect would silently stop commands
-   * that run as an administrator, such as `wp plugin`.
+   * two-factor.
    */
   public static function requireTwoFactor()
   {

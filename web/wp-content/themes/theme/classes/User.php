@@ -94,7 +94,7 @@ class User
   }
 
   /**
-   * Get the user display name, or an empty string if the user does not exist.
+   * Get the user display name.
    */
   public function name(): string
   {

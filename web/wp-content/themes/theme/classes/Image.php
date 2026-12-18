@@ -32,7 +32,7 @@ class Image
   }
 
   /**
-   * Handle image resizing with Glide. Only accepts URLs signed by this class, so visitors can't fill the disk with other sizes.
+   * Handle image resizing with Glide.
    */
   public static function handleResize()
   {
@@ -44,7 +44,7 @@ class Image
       return;
     }
 
-    // Return the resized image, or the 404 page if the signature is invalid or the file is missing or not an image
+    // Return the resized image, or the 404 page if that fails
     try {
       static::signature()->validateRequest($uri, $params);
 
@@ -159,7 +159,7 @@ class Image
   }
 
   /**
-   * Get the signed Glide URL of the resized image. Images outside our uploads, such as production images on a local site, keep their own URL.
+   * Get the signed Glide URL of the resized image.
    */
   private function resize(array $params): string
   {

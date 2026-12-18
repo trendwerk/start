@@ -19,7 +19,7 @@ trait IsPost
   }
 
   /**
-   * Get the previewed version of a post. WordPress only puts unsaved changes in the global post, so get_post() would return the published version.
+   * Get the previewed version of a post.
    */
   private static function preview(int $id): ?WP_Post
   {
@@ -47,7 +47,7 @@ trait IsPost
   }
 
   /**
-   * Get the filtered post content, or the password form if the post is protected.
+   * Get the filtered post content.
    */
   public function content(): string
   {
@@ -83,7 +83,7 @@ trait IsPost
   }
 
   /**
-   * Get one ACF field value for this post, or null if ACF is not active.
+   * Get one ACF field value for this post.
    */
   public function field(string $name): mixed
   {
