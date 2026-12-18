@@ -15,7 +15,19 @@ trait IsPost
   public function __construct(int $id)
   {
     $this->id = $id;
-    $this->wpPost = get_post($id);
+    $this->wpPost = static::preview($id) ?? get_post($id);
+  }
+
+  /**
+   * Get the previewed version of a post. WordPress only puts unsaved changes in the global post, so get_post() would return the published version.
+   */
+  private static function preview(int $id): ?WP_Post
+  {
+    $post = $GLOBALS['post'] ?? null;
+
+    return is_preview() && $post instanceof WP_Post && $post->ID === $id
+      ? $post
+      : null;
   }
 
   /**
@@ -31,18 +43,19 @@ trait IsPost
    */
   public function title(): string
   {
-    return get_the_title($this->id);
+    return get_the_title($this->wpPost ?? $this->id);
   }
 
   /**
-   * Get the filtered post content.
+   * Get the filtered post content, or the password form if the post is protected.
    */
   public function content(): string
   {
-    return apply_filters(
-      'the_content',
-      get_post_field('post_content', $this->id)
-    );
+    if (post_password_required($this->wpPost)) {
+      return get_the_password_form($this->wpPost);
+    }
+
+    return apply_filters('the_content', $this->wpPost->post_content ?? '');
   }
 
   /**
