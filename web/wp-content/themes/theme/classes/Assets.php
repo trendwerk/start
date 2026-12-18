@@ -54,12 +54,15 @@ class Assets
     // Enqueue custom font
     wp_enqueue_style('font', static::$fontUrl);
 
-    // Enqueue scripts and styles from the Vite development server or compiled files
-    if (is_array(wp_remote_get('http://localhost:5173/'))) {
+    // Enqueue scripts and styles from the Vite development server if it runs locally, or compiled files
+    if (
+      WP_ENV === 'development' &&
+      is_array(wp_remote_get('http://localhost:5173/'))
+    ) {
       wp_enqueue_script('vite', 'http://localhost:5173/@vite/client');
       wp_enqueue_script(
         'theme',
-        'http://localhost:5173/' . static::$scriptPath
+        'http://localhost:5173/' . static::$scriptPath,
       );
     } else {
       wp_enqueue_script('theme', get_theme_file_uri(static::compiled('js')));
