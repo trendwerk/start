@@ -32,6 +32,12 @@ class Menu
   {
     global $wp;
     $request = $wp->request ?? '';
+
+    // Search results and previews have no path either, but they are not the homepage
+    if ($request === '' && !is_front_page()) {
+      return;
+    }
+
     static::$currentUrl = trailingslashit(home_url($request));
   }
 
