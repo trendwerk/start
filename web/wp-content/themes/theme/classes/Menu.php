@@ -5,7 +5,7 @@ namespace Theme;
 class Menu
 {
   private mixed $menu;
-  private static string $currentUrl = '';
+  private static ?string $currentUrl = null;
 
   public static function init(): void
   {
@@ -150,7 +150,7 @@ class Menu
         $urls = array_merge($urls, $this->getSubitemUrls($item));
       }
 
-      $item->isParent = $children && in_array(static::$currentUrl, $urls);
+      $item->isParent = $children && in_array(static::$currentUrl, $urls, true);
       $item->children = $this->addIsParent($children);
 
       return $item;
