@@ -83,11 +83,11 @@ trait IsPost
   }
 
   /**
-   * Get one ACF field value for this post.
+   * Get one ACF field value for this post, or null if ACF is not active.
    */
   public function field(string $name): mixed
   {
-    return get_field($name, $this->id);
+    return function_exists('get_field') ? get_field($name, $this->id) : null;
   }
 
   /**
