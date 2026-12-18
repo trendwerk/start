@@ -15,10 +15,10 @@ final class Admin
     add_filter('custom_menu_order', '__return_true');
 
     // Reorder admin menu items
-    add_action('menu_order', [static::class, 'menuOrder']);
+    add_filter('menu_order', [static::class, 'menuOrder']);
 
     // Remove admin bar items
-    add_action('admin_bar_menu', [static::class, 'adminBar']);
+    add_action('admin_bar_menu', [static::class, 'adminBar'], 999);
 
     // Hide the WordPress update notice
     add_action('admin_head', [static::class, 'adminNotices']);
