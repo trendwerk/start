@@ -1,85 +1,264 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Custom theme\n"
-"POT-Creation-Date: 2025-06-03 14:32+0200\n"
-"PO-Revision-Date: 2025-06-03 14:32+0200\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"Language: nl\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+"Language-Team: \n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-18T11:07:17+00:00\n"
+"POT-Creation-Date: 2025-06-03 14:32+0200\n"
+"Project-Id-Version: Custom theme\n"
+"Report-Msgid-Bugs-To: \n"
 "X-Generator: Poedit 3.6\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-Flags-xgettext: --add-comments=translators:\n"
-"X-Poedit-WPHeader: style.css\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: "
-"__;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: *.min.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-WPHeader: style.css\n"
+
+#. Theme Name of the theme
+#: style.css:2
+msgid "Theme"
+msgstr "Thema"
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://github.com/sboerrigter/start"
+msgstr "https://github.com/sboerrigter/start"
+
+#. Description of the theme
+#: style.css:4
+msgid "Custom WordPress theme, built with <a href=\"https://github.com/sboerrigter/start\">Start</a>."
+msgstr "Maatwerk WordPress theme, gemaakt met <a href=“https://github.com/sboerrigter/start”>Start</a>."
+
+#. Author of the theme
+#: style.css:5
+msgid "Sjoerd Boerrigter"
+msgstr "Sjoerd Boerrigter"
+
+#. Author URI of the theme
+#: style.css:6
+msgid "https://www.bonsjoerd.eu"
+msgstr "https://www.bonsjoerd.eu"
 
 #: 404.php:8
 msgid "Page not found"
 msgstr "Pagina niet gevonden"
 
-#: 404.php:13
-msgid ""
-"Unfortunately, this page does not exist. You can go to the homepage, or use "
-"the menu above to navigate to other pages."
-msgstr ""
-"Deze pagina bestaat helaas niet. Je kan naar de homepagina gaan, of het menu "
-"hierboven gebruiken om naar andere pagina's te navigeren."
+#: 404.php:12
+msgid "Unfortunately, this page does not exist. You can go to the homepage, or use the menu above to navigate to other pages."
+msgstr "Deze pagina bestaat helaas niet. Je kan naar de homepagina gaan, of het menu hierboven gebruiken om naar andere pagina's te navigeren."
 
 #: 404.php:19
 msgid "To the homepage"
 msgstr "Naar de homepagina"
 
-#: components/latest-posts.php:11
+#: classes/Blocks/LatestPosts.php:28
+#: classes/Blocks/LatestPosts.php:84
+#: index.php:32
+msgid "Latest articles"
+msgstr "Laatste artikelen"
+
+#: classes/Blocks/LatestPosts.php:33
+msgid "Three latest articles, can be filtered by category"
+msgstr "Drie laatste artikelen, kan gefilterd worden op categorie"
+
+#: classes/Blocks/LatestPosts.php:82
+#: classes/Traits/HasFields.php:66
+msgid "Title"
+msgstr "Titel"
+
+#: classes/Blocks/LatestPosts.php:89
+msgid "Category"
+msgstr "Categorie"
+
+#: classes/Blocks/LatestPosts.php:90
+msgid "Select a category to only show articles from this category."
+msgstr "Selecteer een categorie om alleen artikelen uit deze categorie weer te geven."
+
+#: classes/Editor.php:76
+msgid "Custom"
+msgstr "Custom"
+
+#: classes/GeneralContent.php:17
+msgid "General content"
+msgstr "Algemene inhoud"
+
+#: classes/GeneralContent.php:36
+msgid "General"
+msgstr "Algemeen"
+
+#: classes/Menu.php:24
+#: components/menu.php:8
+msgid "Main menu"
+msgstr "Hoofdmenu"
+
+#: classes/Menu.php:25
+#: components/footer.php:19
+msgid "Footer menu"
+msgstr "Footer menu"
+
+#: classes/PostTypes/Page.php:19
+msgid "Pages"
+msgstr "Pagina’s"
+
+#: classes/PostTypes/Page.php:20
+msgid "Page"
+msgstr "Pagina"
+
+#: classes/PostTypes/Page.php:37
+#: classes/PostTypes/Post.php:39
+#: classes/User.php:46
+msgid "settings"
+msgstr "instellingen"
+
+#: classes/PostTypes/Post.php:21
+msgid "Posts"
+msgstr "Berichten"
+
+#: classes/PostTypes/Post.php:22
+msgid "Post"
+msgstr "Bericht"
+
+#: classes/PostTypes/Post.php:44
+#: classes/Traits/HasFields.php:25
+msgid "Image"
+msgstr "Afbeelding"
+
+#: classes/PostTypes/Post.php:76
+msgid "By"
+msgstr "Door"
+
+#: classes/PostTypes/Post.php:95
+msgid "category"
+msgstr "categorie"
+
+#: classes/PostTypes/Post.php:96
+msgid "categories"
+msgstr "categorieën"
+
+#: classes/Traits/HasFields.php:18
+msgid "Header"
+msgstr "Header"
+
+#: classes/Traits/HasFields.php:46
+msgid "Call to action"
+msgstr "Call to action"
+
+#: classes/Traits/HasFields.php:54
+msgid "Show component"
+msgstr "Component weergeven"
+
+#: classes/Traits/HasFields.php:55
+msgid "Show \"Call to action\" component on this page"
+msgstr "“Call to action” component weergeven op deze pagina"
+
+#: classes/Traits/HasFields.php:85
+msgid "Text"
+msgstr "Tekst"
+
+#: classes/Traits/HasFields.php:134
+msgid "Buttons"
+msgstr "Knoppen"
+
+#: classes/Traits/HasFields.php:137
+msgid "+ Add button"
+msgstr "+ Knop toevoegen"
+
+#: classes/Traits/HasFields.php:142
+msgid "Button"
+msgstr "Knop"
+
+#: classes/Traits/HasFields.php:149
+msgid "Style"
+msgstr "Stijl"
+
+#: classes/Traits/HasFields.php:152
+msgid "Blue"
+msgstr "Blauw"
+
+#: classes/Traits/HasFields.php:153
+msgid "Blue outline"
+msgstr "Blauw omlijnd"
+
+#: classes/Traits/HasFields.php:154
+msgid "Gray"
+msgstr "Grijs"
+
+#: classes/Traits/HasFields.php:155
+msgid "Gray outline"
+msgstr "Grijs omlijnd"
+
+#: classes/Traits/HasFields.php:176
+#, php-format
+msgid "Overwrites the default value in %s settings."
+msgstr "Overschrijft de standaard waarde in %s instellingen."
+
+#: classes/User.php:46
+msgid "User"
+msgstr "Gebruiker"
+
+#: classes/User.php:51
+msgid "Photo"
+msgstr "Foto"
+
+#: components/latest-posts.php:14
 msgid "View all articles"
 msgstr "Bekijk alle artikelen"
 
-#: components/pagination.php:16
+#: components/menu-item.php:54
+#, php-format
+msgid "Submenu of %s"
+msgstr "Submenu van %s"
+
+#: components/menu-toggle.php:4
+msgid "Menu"
+msgstr "Menu"
+
+#: components/pagination.php:19
 msgid "Previous page"
 msgstr "Vorige pagina"
 
-#: components/pagination.php:28
+#: components/pagination.php:31
 msgid "Next page"
 msgstr "Volgende pagina"
 
-#: components/post-tags.php:9
+#: components/post-tags.php:10
 msgid "Tags"
 msgstr "Tags"
 
-#: components/post.php:33
+#: components/post.php:36
 msgid "Read more"
 msgstr "Lees meer"
 
-#: components/posts.php:12
+#: components/posts.php:13
 msgid "No articles were found"
 msgstr "Er zijn geen artikelen gevonden"
 
-#: components/related-posts.php:2
+#: components/related-posts.php:3
 msgid "Related posts"
 msgstr "Gerelateerde berichten"
 
-#: components/share.php:7
+#: components/share.php:9
 msgid "E-mail this article"
 msgstr "Stuur dit artikel per e-mail"
 
-#: components/share.php:12
+#: components/share.php:14
 msgid "Share this article via WhatsApp"
 msgstr "Deel dit artikel via WhatsApp"
 
-#: components/share.php:17
+#: components/share.php:19
 msgid "Share this article on LinkedIn"
 msgstr "Deel dit artikel op LinkedIn"
 
-#: components/share.php:22
+#: components/share.php:24
 msgid "Share this article on Facebook"
 msgstr "Deel dit artikel op Facebook"
 
-#: components/share.php:27
+#: components/share.php:29
 msgid "Share this article on X"
 msgstr "Deel dit artikel op X"
 
@@ -87,172 +266,22 @@ msgstr "Deel dit artikel op X"
 msgid "Share this article"
 msgstr "Deel dit artikel"
 
-#: index.php:10
+#: components/youtube.php:16
+msgid "Play YouTube video"
+msgstr "YouTube-video afspelen"
+
+#: index.php:15
+msgid "Search results for"
+msgstr "Zoekresultaten voor"
+
+#: index.php:19
 msgid "Articles by"
 msgstr "Artikelen van"
 
-#: index.php:17
+#: index.php:23
 msgid "Articles about"
 msgstr "Artikelen over"
 
-#: src/Blocks/LatestPosts.php:23 src/Blocks/LatestPosts.php:80
-msgid "Latest articles"
-msgstr "Laatste artikelen"
-
-#: src/Blocks/LatestPosts.php:25
-msgid "Three latest articles, can be filtered by category"
-msgstr "Drie laatste artikelen, kan gefilterd worden op categorie"
-
-#: src/Blocks/LatestPosts.php:78 src/Traits/HasFields.php:58
-msgid "Title"
-msgstr "Titel"
-
-#: src/Blocks/LatestPosts.php:85
-msgid "Category"
-msgstr "Categorie"
-
-#: src/Blocks/LatestPosts.php:87
-msgid "Select a category to only show articles from this category."
-msgstr ""
-"Selecteer een categorie om alleen artikelen uit deze categorie weer te geven."
-
-#: src/Editor.php:61
-msgid "Custom"
-msgstr "Custom"
-
-#: src/GeneralContent.php:24
-msgid "General content"
-msgstr "Algemene inhoud"
-
-#: src/GeneralContent.php:31
-msgid "General"
-msgstr "Algemeen"
-
-#: src/Menu.php:18
-msgid "Main menu"
-msgstr "Hoofdmenu"
-
-#: src/Menu.php:19
-msgid "Footer menu"
-msgstr "Footer menu"
-
-#: src/PostTypes/Page.php:25 src/PostTypes/Post.php:27
-msgid "Pages"
-msgstr "Pagina’s"
-
-#: src/PostTypes/Page.php:26 src/PostTypes/Post.php:28
-msgid "Page"
-msgstr "Pagina"
-
-#: src/PostTypes/Page.php:37 src/PostTypes/Post.php:39
-msgid "settings"
-msgstr "instellingen"
-
-#: src/PostTypes/Post.php:44 src/Traits/HasFields.php:22
-msgid "Image"
-msgstr "Afbeelding"
-
-#: src/PostTypes/Post.php:74
-msgid "By"
-msgstr "Door"
-
-#: src/PostTypes/Post.php:93
-msgid "category"
-msgstr "categorie"
-
-#: src/PostTypes/Post.php:94
-msgid "categories"
-msgstr "categorieën"
-
-#: src/Traits/HasFields.php:15
-msgid "Header"
-msgstr "Header"
-
-#: src/Traits/HasFields.php:38
-msgid "Call to action"
-msgstr "Call to action"
-
-#: src/Traits/HasFields.php:46
-msgid "Show component"
-msgstr "Component weergeven"
-
-#: src/Traits/HasFields.php:48
-msgid "Show \"Call to action\" component on this page"
-msgstr "“Call to action” component weergeven op deze pagina"
-
-#: src/Traits/HasFields.php:77
-msgid "Text"
-msgstr "Tekst"
-
-#: src/Traits/HasFields.php:123
-msgid "Buttons"
-msgstr "Knoppen"
-
-#: src/Traits/HasFields.php:126
-msgid "+ Add button"
-msgstr "+ Knop toevoegen"
-
-#: src/Traits/HasFields.php:131
-msgid "Button"
-msgstr "Knop"
-
-#: src/Traits/HasFields.php:138
-msgid "Style"
-msgstr "Stijl"
-
-#: src/Traits/HasFields.php:141
-msgid "Blue"
-msgstr "Blauw"
-
-#: src/Traits/HasFields.php:142
-msgid "Blue outline"
-msgstr "Blauw omlijnd"
-
-#: src/Traits/HasFields.php:143
-msgid "Gray"
-msgstr "Grijs"
-
-#: src/Traits/HasFields.php:144
-msgid "Gray outline"
-msgstr "Grijs omlijnd"
-
-#: src/Traits/HasFields.php:162
-#, php-format
-msgid "Overwrites the default value in %s settings."
-msgstr "Overschrijft de standaard waarde in %s instellingen."
-
-#. Theme Name of the plugin/theme
-msgid "Theme"
-msgstr "Thema"
-
-#. Theme URI of the plugin/theme
-msgid "https://github.com/sboerrigter/start"
-msgstr "https://github.com/sboerrigter/start"
-
-#. Description of the plugin/theme
-msgid ""
-"Custom WordPress theme, built with <a href=\"https://github.com/sboerrigter/"
-"start\">Start</a>."
-msgstr ""
-"Maatwerk WordPress theme, gemaakt met <a href=“https://github.com/"
-"sboerrigter/start”>Start</a>."
-
-#. Author of the plugin/theme
-msgid "Sjoerd Boerrigter"
-msgstr "Sjoerd Boerrigter"
-
-#. Author URI of the plugin/theme
-msgid "https://www.bonsjoerd.eu"
-msgstr "https://www.bonsjoerd.eu"
-
-#~ msgid "Posts"
-#~ msgstr "Berichten"
-
-#~ msgid "Post"
-#~ msgstr "Bericht"
-
-#~ msgid "Latest posts"
-#~ msgstr "Laatste berichten"
-
-#~ msgid "Stuur dit artikel per e-mail"
-#~ msgstr "Stuur dit artikel per e-mail"
+#: index.php:27
+msgid "Articles from"
+msgstr "Artikelen van"
