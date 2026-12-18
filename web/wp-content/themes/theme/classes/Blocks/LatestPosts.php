@@ -2,6 +2,7 @@
 
 namespace Theme\Blocks;
 
+use Theme\Editor;
 use Theme\PostTypes\Post;
 use Theme\Taxonomies\Category;
 
@@ -34,7 +35,7 @@ class LatestPosts
         'theme'
       ),
       'category' => 'custom',
-      'icon' => 'admin-post',
+      'icon' => Editor::icon('pin'),
       'mode' => 'auto',
       'supports' => ['align' => false],
       'render_callback' => function () {

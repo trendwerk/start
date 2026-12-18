@@ -35,7 +35,7 @@ class GeneralContent
       'menu_slug' => static::$name,
       'menu_title' => __('General', 'theme'),
       'page_title' => static::$title,
-      'icon_url' => 'dashicons-welcome-widgets-menus',
+      'icon_url' => 'core-admin/layout',
     ]);
   }
 

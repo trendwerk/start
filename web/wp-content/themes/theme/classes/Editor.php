@@ -79,4 +79,14 @@ class Editor
 
     return array_merge([$text, $media, $design, $custom], $rest);
   }
+
+  /**
+   * Get the SVG of a WordPress icon for a custom block. Reads the file, because blocks are registered before wp_get_icon() is available.
+   */
+  public static function icon(string $name): string
+  {
+    return file_get_contents(
+      ABSPATH . WPINC . "/images/icon-library/{$name}.svg"
+    );
+  }
 }
