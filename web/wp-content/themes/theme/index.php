@@ -6,22 +6,30 @@ if (!defined('ABSPATH')) {
 use Theme\PostTypes\Page;
 use Theme\PostTypes\Post;
 
-$p = new Page(get_option('page_for_posts'));
+// The posts page, or null if the homepage shows the latest posts
+$postsPage = (int) get_option('page_for_posts');
+$p = $postsPage ? new Page($postsPage) : null;
 
 // Title
-if (is_author()) {
+if (is_search()) {
+  $label = __('Search results for', 'theme');
+  $query = get_search_query();
+  $title = "{$label} &ldquo;{$query}&rdquo;";
+} elseif (is_author()) {
   $label = __('Articles by', 'theme');
-  $author = get_the_author();
+  $author = get_the_author_meta('display_name', get_queried_object_id());
   $title = "{$label} {$author}";
 } elseif (is_category() || is_tag() || is_tax()) {
-  $term = get_queried_object();
-
-  if ($term && isset($term->name)) {
-    $label = __('Articles about', 'theme');
-    $title = "{$label} &ldquo;{$term->name}&rdquo;";
-  }
+  $label = __('Articles about', 'theme');
+  $term = single_term_title('', false);
+  $title = "{$label} &ldquo;{$term}&rdquo;";
+} elseif (is_date()) {
+  $label = __('Articles from', 'theme');
+  $format = is_year() ? 'Y' : (is_month() ? 'F Y' : '');
+  $date = get_the_date($format);
+  $title = "{$label} {$date}";
 } else {
-  $title = $p->title();
+  $title = $p ? $p->title() : __('Latest articles', 'theme');
 }
 
 // Posts
