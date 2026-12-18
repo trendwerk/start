@@ -94,11 +94,11 @@ class User
   }
 
   /**
-   * Get the user display name.
+   * Get the user display name, or an empty string if the user does not exist.
    */
   public function name(): string
   {
-    return $this->wpUser->display_name;
+    return $this->wpUser ? $this->wpUser->display_name : '';
   }
 
   /**
@@ -116,6 +116,10 @@ class User
   {
     if ($photo = get_field('photo', 'user_' . $this->id)) {
       return $photo;
+    }
+
+    if (!$this->wpUser) {
+      return null;
     }
 
     $avatar = get_avatar_data($this->wpUser->user_email, ['size' => $size]);
