@@ -13,7 +13,7 @@ $image = Oembed::thumbnail($youtubeId);
   data-name="youtube"
 >
   <button
-    aria-label="Play YouTube video"
+    aria-label="<?= esc_attr__('Play YouTube video', 'theme'); ?>"
     class="youtube absolute top-0 left-0 w-full h-full group cursor-pointer"
     data-youtube-id="<?= $youtubeId; ?>"
   >
@@ -33,6 +33,7 @@ $image = Oembed::thumbnail($youtubeId);
     </div>
 
     <img
+      alt=""
       class="
         absolute left-0 top-0 w-full h-full object-cover
         group-hover:scale-110 transition-transform ease-out duration-300

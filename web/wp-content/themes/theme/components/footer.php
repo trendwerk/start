@@ -15,7 +15,10 @@ $menu = new Menu('footer');
     &copy; <?= date('Y'); ?> - <?= get_bloginfo('name'); ?>
   </div>
 
-  <div class="flex flex-wrap justify-center items-end">
+  <nav
+    aria-label="<?= esc_attr__('Footer menu', 'theme'); ?>"
+    class="flex flex-wrap justify-center items-end"
+  >
     <?php foreach ($menu->items() as $item) { ?>
       <a
         class="px-4 py-1 font-semibold no-underline text-gray-800 hover:text-primary-600"
@@ -25,7 +28,7 @@ $menu = new Menu('footer');
         <?= $item->title; ?>
       </a>
     <?php } ?>
-  </div>
+  </nav>
 </footer>
 
 <?php wp_footer(); ?>

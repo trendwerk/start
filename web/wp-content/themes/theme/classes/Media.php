@@ -57,7 +57,7 @@ class Media
     add_filter('content_save_pre', [static::class, 'localContentImages']);
 
     // Redirect attachment pages to the attachment files
-    add_filter('template_redirect', [static::class, 'redirect']);
+    add_action('template_redirect', [static::class, 'redirect']);
 
     // Disable attachment canonical redirect links
     add_filter('redirect_canonical', [static::class, 'canonical'], 0, 1);

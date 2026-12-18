@@ -169,7 +169,7 @@ trait HasFields
    */
   private static function defaultInstructions(): string
   {
-    $title = GeneralContent::$title;
+    $title = GeneralContent::title();
     $adminUrl = esc_url(admin_url('admin.php?page=' . GeneralContent::$name));
 
     return sprintf(

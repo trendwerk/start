@@ -5,7 +5,7 @@ namespace Theme;
 class Menu
 {
   private mixed $menu;
-  private static string $currentUrl = '';
+  private static ?string $currentUrl = null;
 
   public static function init(): void
   {
@@ -32,6 +32,12 @@ class Menu
   {
     global $wp;
     $request = $wp->request ?? '';
+
+    // Search results and previews have no path either, but they are not the homepage
+    if ($request === '' && !is_front_page()) {
+      return;
+    }
+
     static::$currentUrl = trailingslashit(home_url($request));
   }
 
@@ -144,7 +150,7 @@ class Menu
         $urls = array_merge($urls, $this->getSubitemUrls($item));
       }
 
-      $item->isParent = $children && in_array(static::$currentUrl, $urls);
+      $item->isParent = $children && in_array(static::$currentUrl, $urls, true);
       $item->children = $this->addIsParent($children);
 
       return $item;

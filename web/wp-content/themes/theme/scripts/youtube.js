@@ -19,6 +19,7 @@ elements.forEach((element) => {
     video.setAttribute('frameborder', '0');
     video.setAttribute('loading', 'lazy');
     video.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    video.setAttribute('title', 'YouTube video');
 
     element.replaceWith(video);
   });

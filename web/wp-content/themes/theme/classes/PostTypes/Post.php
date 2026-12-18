@@ -13,15 +13,9 @@ class Post
   use HasFields;
 
   public static string $postType = 'post';
-  public static array $labels;
 
   public static function init(): void
   {
-    static::$labels = [
-      'name' => __('Posts', 'theme'),
-      'singular_name' => __('Post', 'theme'),
-    ];
-
     // Register post fields
     add_action('acf/init', [static::class, 'registerFields']);
   }
@@ -35,8 +29,7 @@ class Post
 
     acf_add_local_field_group([
       'key' => "{$key}_settings",
-      'title' =>
-        static::$labels['singular_name'] . ' ' . __('settings', 'theme'),
+      'title' => __('Post', 'theme') . ' ' . __('settings', 'theme'),
       'fields' => [
         [
           'key' => "field_{$key}_thumbnail",
@@ -187,6 +180,6 @@ class Post
 
     return array_map(function ($id) {
       return new self($id);
-    }, $posts);
+    }, array_slice($posts, 0, $number));
   }
 }

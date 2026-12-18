@@ -10,7 +10,7 @@ if (empty($buttons)) {
 >
   <?php foreach ($buttons as $button) { ?>
     <?= component('button', array_merge([
-      'class' => $button['style'] == 'blue' ? 'button' : "button-{$button['style']}",
+      'class' => $button['style'] == 'blue' ? 'button' : "button button-{$button['style']}",
     ], $button['link'])); ?>
   <?php } ?>
 </div>

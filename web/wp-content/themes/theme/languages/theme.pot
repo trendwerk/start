@@ -1,145 +1,274 @@
-#, fuzzy
+# Copyright (C) 2026 Sjoerd Boerrigter
+# This file is distributed under the same license as the Theme theme.
 msgid ""
 msgstr ""
-"Project-Id-Version: Custom theme\n"
-"POT-Creation-Date: 2025-04-07 15:10+0200\n"
-"PO-Revision-Date: 2025-03-28 11:32+0100\n"
-"Last-Translator: \n"
-"Language-Team: \n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
-"X-Generator: Poedit 3.5\n"
-"X-Poedit-Basepath: ..\n"
-"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
-"X-Poedit-WPHeader: style.css\n"
-"X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
-"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;"
-"_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
-"X-Poedit-SearchPath-0: .\n"
-"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-18T11:10:18+00:00\n"
+"Project-Id-Version: Theme 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/theme\n"
+"X-Domain: theme\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
-#: src/Menu.php:14
-msgid "Main menu"
+#. Theme Name of the theme
+#: style.css:2
+msgid "Theme"
 msgstr ""
 
-#: src/Menu.php:15
-msgid "Footer menu"
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://github.com/sboerrigter/start"
 msgstr ""
 
-#: src/Plugins/Acf/GeneralContent.php:20
-msgid "General content"
+#. Description of the theme
+#: style.css:4
+msgid "Custom WordPress theme, built with <a href=\"https://github.com/sboerrigter/start\">Start</a>."
 msgstr ""
 
-#: src/Plugins/Acf/GeneralContent.php:32
-msgid "General"
+#. Author of the theme
+#: style.css:5
+msgid "Sjoerd Boerrigter"
 msgstr ""
 
-#: src/PostTypes/Page.php:17
-msgid "Pages"
+#. Author URI of the theme
+#: style.css:6
+msgid "https://www.bonsjoerd.eu"
 msgstr ""
 
-#: src/PostTypes/Page.php:18
-msgid "Page"
+#: 404.php:8
+msgid "Page not found"
 msgstr ""
 
-#: src/PostTypes/Page.php:31 src/PostTypes/Post.php:31
-msgid "settings"
+#: 404.php:12
+msgid "Unfortunately, this page does not exist. You can go to the homepage, or use the menu above to navigate to other pages."
 msgstr ""
 
-#: src/PostTypes/Post.php:17
-msgid "Posts"
+#: 404.php:19
+msgid "To the homepage"
 msgstr ""
 
-#: src/PostTypes/Post.php:18
-msgid "Post"
+#: classes/Blocks/LatestPosts.php:28
+#: classes/Blocks/LatestPosts.php:84
+#: index.php:32
+msgid "Latest articles"
 msgstr ""
 
-#: src/Traits/HasFields.php:15
-msgid "Header"
+#: classes/Blocks/LatestPosts.php:33
+msgid "Three latest articles, can be filtered by category"
 msgstr ""
 
-#: src/Traits/HasFields.php:22
-msgid "Image"
-msgstr ""
-
-#: src/Traits/HasFields.php:38
-msgid "Call to action"
-msgstr ""
-
-#: src/Traits/HasFields.php:46
-msgid "Show component"
-msgstr ""
-
-#: src/Traits/HasFields.php:48
-msgid "Show \"Call to action\" component on this page"
-msgstr ""
-
-#: src/Traits/HasFields.php:57
+#: classes/Blocks/LatestPosts.php:82
+#: classes/Traits/HasFields.php:66
 msgid "Title"
 msgstr ""
 
-#: src/Traits/HasFields.php:76
+#: classes/Blocks/LatestPosts.php:89
+msgid "Category"
+msgstr ""
+
+#: classes/Blocks/LatestPosts.php:90
+msgid "Select a category to only show articles from this category."
+msgstr ""
+
+#: classes/Editor.php:76
+msgid "Custom"
+msgstr ""
+
+#: classes/GeneralContent.php:31
+msgid "General content"
+msgstr ""
+
+#: classes/GeneralContent.php:41
+msgid "General"
+msgstr ""
+
+#: classes/Menu.php:24
+#: components/menu.php:8
+msgid "Main menu"
+msgstr ""
+
+#: classes/Menu.php:25
+#: components/footer.php:19
+msgid "Footer menu"
+msgstr ""
+
+#: classes/PostTypes/Page.php:31
+msgid "Page"
+msgstr ""
+
+#: classes/PostTypes/Page.php:31
+#: classes/PostTypes/Post.php:33
+#: classes/User.php:46
+msgid "settings"
+msgstr ""
+
+#: classes/PostTypes/Post.php:33
+msgid "Post"
+msgstr ""
+
+#: classes/PostTypes/Post.php:38
+#: classes/Traits/HasFields.php:25
+msgid "Image"
+msgstr ""
+
+#: classes/PostTypes/Post.php:70
+msgid "By"
+msgstr ""
+
+#: classes/PostTypes/Post.php:89
+msgid "category"
+msgstr ""
+
+#: classes/PostTypes/Post.php:90
+msgid "categories"
+msgstr ""
+
+#: classes/Traits/HasFields.php:18
+msgid "Header"
+msgstr ""
+
+#: classes/Traits/HasFields.php:46
+msgid "Call to action"
+msgstr ""
+
+#: classes/Traits/HasFields.php:54
+msgid "Show component"
+msgstr ""
+
+#: classes/Traits/HasFields.php:55
+msgid "Show \"Call to action\" component on this page"
+msgstr ""
+
+#: classes/Traits/HasFields.php:85
 msgid "Text"
 msgstr ""
 
-#: src/Traits/HasFields.php:122
+#: classes/Traits/HasFields.php:134
 msgid "Buttons"
 msgstr ""
 
-#: src/Traits/HasFields.php:125
+#: classes/Traits/HasFields.php:137
 msgid "+ Add button"
 msgstr ""
 
-#: src/Traits/HasFields.php:130
+#: classes/Traits/HasFields.php:142
 msgid "Button"
 msgstr ""
 
-#: src/Traits/HasFields.php:137
+#: classes/Traits/HasFields.php:149
 msgid "Style"
 msgstr ""
 
-#: src/Traits/HasFields.php:140
+#: classes/Traits/HasFields.php:152
 msgid "Blue"
 msgstr ""
 
-#: src/Traits/HasFields.php:141
+#: classes/Traits/HasFields.php:153
 msgid "Blue outline"
 msgstr ""
 
-#: src/Traits/HasFields.php:142
+#: classes/Traits/HasFields.php:154
 msgid "Gray"
 msgstr ""
 
-#: src/Traits/HasFields.php:143
+#: classes/Traits/HasFields.php:155
 msgid "Gray outline"
 msgstr ""
 
-#: src/Traits/HasFields.php:161
+#: classes/Traits/HasFields.php:176
 #, php-format
 msgid "Overwrites the default value in %s settings."
 msgstr ""
 
-#. Theme Name of the plugin/theme
-msgid "Theme"
+#: classes/User.php:46
+msgid "User"
 msgstr ""
 
-#. Theme URI of the plugin/theme
-msgid "https://github.com/sboerrigter/start"
+#: classes/User.php:51
+msgid "Photo"
 msgstr ""
 
-#. Description of the plugin/theme
-msgid ""
-"Custom WordPress theme, built with <a href=\"https://github.com/sboerrigter/"
-"start\">Start</a>."
+#: components/latest-posts.php:14
+msgid "View all articles"
 msgstr ""
 
-#. Author of the plugin/theme
-msgid "Sjoerd Boerrigter"
+#: components/menu-item.php:54
+#, php-format
+msgid "Submenu of %s"
 msgstr ""
 
-#. Author URI of the plugin/theme
-msgid "https://www.bonsjoerd.eu"
+#: components/menu-toggle.php:4
+msgid "Menu"
+msgstr ""
+
+#: components/pagination.php:19
+msgid "Previous page"
+msgstr ""
+
+#: components/pagination.php:31
+msgid "Next page"
+msgstr ""
+
+#: components/post-tags.php:10
+msgid "Tags"
+msgstr ""
+
+#: components/post.php:36
+msgid "Read more"
+msgstr ""
+
+#: components/posts.php:13
+msgid "No articles were found"
+msgstr ""
+
+#: components/related-posts.php:3
+msgid "Related posts"
+msgstr ""
+
+#: components/share.php:9
+msgid "E-mail this article"
+msgstr ""
+
+#: components/share.php:14
+msgid "Share this article via WhatsApp"
+msgstr ""
+
+#: components/share.php:19
+msgid "Share this article on LinkedIn"
+msgstr ""
+
+#: components/share.php:24
+msgid "Share this article on Facebook"
+msgstr ""
+
+#: components/share.php:29
+msgid "Share this article on X"
+msgstr ""
+
+#: components/share.php:36
+msgid "Share this article"
+msgstr ""
+
+#: components/youtube.php:16
+msgid "Play YouTube video"
+msgstr ""
+
+#: index.php:15
+msgid "Search results for"
+msgstr ""
+
+#: index.php:19
+msgid "Articles by"
+msgstr ""
+
+#: index.php:23
+msgid "Articles about"
+msgstr ""
+
+#: index.php:27
+msgid "Articles from"
 msgstr ""
