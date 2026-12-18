@@ -1,6 +1,6 @@
 .button,
 .wp-block-button .wp-block-button__link {
-  @apply inline-flex gap-1 rounded border-2 px-4 py-2;
+  @apply inline-flex items-center gap-1 rounded border-2 px-4 py-2;
   @apply cursor-pointer font-semibold no-underline;
   @apply border-primary-600 bg-primary-600 text-white;
   @apply hover:border-primary-800 hover:bg-primary-800 hover:text-white;
