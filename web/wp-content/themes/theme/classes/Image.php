@@ -97,8 +97,14 @@ class Image
     $this->fit = $args['fit'] ?? 'crop';
     $this->height = $args['height'];
     $this->loading = $args['loading'] ?? 'lazy';
-    $this->sizes = $args['sizes'] ?? 'auto';
     $this->width = $args['width'];
+
+    // Browsers only support automatic sizes for lazy-loaded images
+    $this->sizes =
+      $args['sizes'] ??
+      ($this->loading === 'lazy'
+        ? 'auto'
+        : "(min-width: {$this->width}px) {$this->width}px, 100vw");
     $this->widths = $args['widths'] ?? [];
 
     // Set src and srcset properties after we've set the other properties
