@@ -187,6 +187,6 @@ class Post
 
     return array_map(function ($id) {
       return new self($id);
-    }, $posts);
+    }, array_slice($posts, 0, $number));
   }
 }
